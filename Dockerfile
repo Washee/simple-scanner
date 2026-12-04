@@ -20,7 +20,7 @@ RUN CGO_ENABLED=0 go build \
 # ==========================================
 # Stage 2: Runtime
 # ==========================================
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Benötigte Systempakete
 RUN apk add --no-cache \
